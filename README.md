@@ -20,8 +20,8 @@ story (inspired by [clay.global](https://clay.global)):
    UI/UX Design (accordion, text-only)
 4. **Selected work** — 3 pillars of project cards, each linking to a real
    case-study page: *High-Craft Visual Design & Prototyping* (Kippo,
-   Aligned), *AI Workflows & Interactive Systems* (Spruce, Ticket Triage
-   — MVP), *Data-Driven MVPs & Product Engineering* (311 Insights)
+   Aligned, Annà Museo), *Retail Automation & Workflow Engineering*
+   (Trends), *Client Websites & Booking Automation* (PTA Tutor)
 5. **Testimonial**
 6. **About** — bio + a lightweight "Currently" tag strip
 7. **FAQ**
@@ -60,11 +60,11 @@ then open `http://localhost:3000`.
 
 ## Case studies
 
-All 4 primary case studies (`/work/kippo`, `/work/aligned`,
-`/work/spruce`, `/work/ticket-triage`) are built from real, verified
-material — see `CLAUDE.md` → "Case study evidence" for the source of
-each claim. `/work/311-insights` is an honest "coming soon" stub; the
-project is real, but its full case-study write-up isn't built yet.
+The live case studies (`/work/kippo`, `/work/aligned`,
+`/work/anna-museo`, `/work/trends`, `/work/pta-tutor`) are built from
+real, verified material — see `CLAUDE.md` for the source of each claim.
+Content files for Spruce, Ticket Triage, and 311 Insights are kept on
+disk but are not on the site.
 
 ## Status
 

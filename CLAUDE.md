@@ -95,7 +95,9 @@ story, inspired by clay.global):
 3. Selected work — now 3 pillars instead of a flat grid:
    - **High-Craft Visual Design & Prototyping**: Kippo, Aligned, **Annà
      Museo (added 2026-09-27, moved here from Pillar 2 the same day)**
-   - **AI Workflows & Interactive Systems**: Spruce — **Ticket Triage
+   - **AI Workflows & Interactive Systems — REMOVED 2026-12-01** (its
+     last project, Spruce, was taken off the site; see Known gaps).
+     History: **Ticket Triage
      — MVP removed here 2026-09-17**, per explicit user decision.
      Its content file (`src/content/work/ticket-triage.ts`) is NOT
      deleted, just removed from `workIndex.ts` — it's real, verified
@@ -421,7 +423,22 @@ Generative AI" service naming.
   description), no image box per service — matches clay.global's pattern.
   Visual/case-study proof lives in the Selected work cards, not here.
 
-## Known gaps (as of 2026-11-16)
+## Known gaps (as of 2026-12-01)
+- **Resolved (Spruce removed from the site, 2026-12-01)**: per explicit
+  user request. Same pattern as Ticket Triage and 311 Insights:
+  `src/content/work/spruce.ts` and `public/images/spruce/` stay on
+  disk, just removed from `workIndex.ts`. It was the only Pillar 2
+  project, so the **"AI Workflows & Interactive Systems" pillar is gone
+  from the homepage** too (restoring Spruce means restoring that
+  `<Pillar>` block in `page.tsx`). `/work/spruce` now 404s. Also: the
+  FAQ AI answer names Trends Studio where it named Spruce, and the
+  sitemap + README entries were updated. Homepage pillar order is now
+  1, 3, 4 (Kippo/Aligned/Annà Museo → Trends → PTA Tutor). **Don't
+  re-add Spruce, or name it in new site copy, unless asked.** Older
+  entries and sections in this file that list Spruce as live are
+  history. **Still stale, not fixed**: `public/sitemap.xml` lists
+  `/work/ticket-triage` and `/work/311-insights` (both off the site) and
+  is missing Annà Museo, Trends, and PTA Tutor.
 - **Added (PTA Tutor case study, 2026-11-16)**: `/work/pta-tutor`,
   content in `src/content/work/pta-tutor.ts`, new homepage **Pillar 4
   "Client Websites & Booking Automation"** (rendered after the other

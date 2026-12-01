@@ -2,7 +2,7 @@ const FAQ_ITEMS = [
   {
     question: "How do you use AI in your process?",
     answer:
-      "As an assistive tool, not a replacement for judgment. I use AI-native tools for engineering, data, prototyping, and shipping — on projects like Spruce and the 311 visualizer, that meant real features, faster, without cutting corners on the fundamentals.",
+      "As an assistive tool, not a replacement for judgment. I use AI-native tools for engineering, data, prototyping, and shipping — on projects like Trends Studio and the 311 visualizer, that meant real features, faster, without cutting corners on the fundamentals.",
   },
   {
     question: "Are you open to full-time roles, contract, or both?",
