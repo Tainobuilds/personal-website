@@ -19,9 +19,9 @@ story (inspired by [clay.global](https://clay.global)):
 3. **Services** — Branding, Digital Products, Development, Generative AI,
    UI/UX Design (accordion, text-only)
 4. **Selected work** — 3 pillars of project cards, each linking to a real
-   case-study page: *High-Craft Visual Design & Prototyping* (Kippo,
-   Aligned, Annà Museo), *Retail Automation & Workflow Engineering*
-   (Trends), *Client Websites & Booking Automation* (PTA Tutor)
+   case-study page: *Retail Automation & AI Workflow Engineering*
+   (Trends), *High-Craft Visual Design & Prototyping* (Kippo, Aligned,
+   Annà Museo), *Client Websites & Booking Automation* (PTA Tutor)
 5. **Testimonial**
 6. **About** — bio + a lightweight "Currently" tag strip
 7. **FAQ**

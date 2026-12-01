@@ -19,14 +19,14 @@ export default function Home() {
           don&apos;t just design for—I live in them.
         </p>
         <Pillar
+          title="Retail Automation & AI Workflow Engineering"
+          description="Built Trends Studio — an AI-assisted system for in-store organization and labeling, live in the biggest dispensary in NYC and saving real time on a busy sales floor."
+          items={getWorkByPillar(3)}
+        />
+        <Pillar
           title="High-Craft Visual Design & Prototyping"
           description="Editorial-quality UX/UI work, from real user research and usability testing to shipped design systems."
           items={getWorkByPillar(1)}
-        />
-        <Pillar
-          title="Retail Automation & Workflow Engineering"
-          description="Built Trends Studio — an AI-assisted system for in-store organization and labeling, live in the biggest dispensary in NYC and saving real time on a busy sales floor."
-          items={getWorkByPillar(3)}
         />
         <Pillar
           title="Client Websites & Booking Automation"

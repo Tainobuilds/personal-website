@@ -92,7 +92,10 @@ story, inspired by clay.global):
 2. Services ("what I offer" — tagline + accordion list) — **Trust
    strip removed 2026-09-23** (see below), so Hero flows straight into
    Services now.
-3. Selected work — now 3 pillars instead of a flat grid:
+3. Selected work — now 3 pillars instead of a flat grid. **Render order
+   since 2026-12-01: Retail Automation & AI Workflow Engineering
+   (Trends) first, then High-Craft Visual Design, then Client
+   Websites** (the list below isn't in render order):
    - **High-Craft Visual Design & Prototyping**: Kippo, Aligned, **Annà
      Museo (added 2026-09-27, moved here from Pillar 2 the same day)**
    - **AI Workflows & Interactive Systems — REMOVED 2026-12-01** (its
@@ -424,6 +427,33 @@ Generative AI" service naming.
   Visual/case-study proof lives in the Selected work cards, not here.
 
 ## Known gaps (as of 2026-12-01)
+- **Resolved (Aligned mockup rebuilt; Trends moved to the top,
+  2026-12-01)**: two requests.
+  1. **Trends**: pillar heading is now **"Retail Automation & AI
+     Workflow Engineering"** (project name stays "Trends", per the
+     user's pick), and that pillar now renders **first** in Selected
+     work. Homepage order: Trends → Kippo/Aligned/Annà Museo → PTA
+     Tutor. Supersedes the 1, 3, 4 order in the entry below.
+  2. **Aligned mockup**: the user reported the screen didn't stick in
+     its frame. Confirmed on both old assets: the still showed a second
+     screen edge and double home indicator, and the video's screen
+     spilled over the bezel. Cause: those pasted/tracked a new screen
+     onto someone else's phone render. **Replaced with a mockup built
+     entirely from the real prototype screens** (`01-welcome`,
+     `02-body-tension` front and center, `05-home`): Pillow draws each
+     bezel around its screen into ONE image, and only that whole image
+     ever moves, so misalignment is impossible. Background uses the
+     product's own Ink and orange. Assets:
+     `public/images/aligned/aligned-trio-hero.webp` (4:3, `bannerImage`
+     and video poster), `aligned-trio-card.webp` (4:5, new `cardImage`),
+     `public/assets/videos/aligned/aligned-trio.mp4` (1440×1080, 60fps,
+     6s: side phones tuck behind the center one and roll back out; first
+     and last frames match the poster, so it loops cleanly). Script is
+     scratchpad-only (`al3/render.py`). The old `mockup-hero*`,
+     `mockup-bodytension*` files are now unused but stay on disk. **For
+     future mockups, don't composite screens onto a third-party device
+     render; build frame and screen together like this.** Older Aligned
+     mockup/video entries below are history.
 - **Resolved (Spruce removed from the site, 2026-12-01)**: per explicit
   user request. Same pattern as Ticket Triage and 311 Insights:
   `src/content/work/spruce.ts` and `public/images/spruce/` stay on

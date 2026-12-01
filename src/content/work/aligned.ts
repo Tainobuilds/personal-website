@@ -11,9 +11,12 @@ export const aligned: WorkContent = {
   role: "Product Designer (UX/UI)",
   timeline: "2026",
   techStack: ["Figma-style tap-through prototype", "Claude Design"],
-  bannerImage: "/images/aligned/mockup-hero-bodytension.webp",
-  bannerVideo: "/assets/videos/aligned/mockup-bodytension-video.mp4",
-  bannerPoster: "/assets/videos/aligned/mockup-bodytension-poster.webp",
+  // Mockup rendered from the real prototype screens: each phone (frame +
+  // screen) is one image that moves as a unit, so a screen can't slip out
+  // of its frame. The video starts and ends on the same frame as bannerImage.
+  bannerImage: "/images/aligned/aligned-trio-hero.webp",
+  cardImage: "/images/aligned/aligned-trio-card.webp",
+  bannerVideo: "/assets/videos/aligned/aligned-trio.mp4",
   bannerFit: "portrait",
   problem:
     "According to Juny — the licensed physical therapist Aligned was built alongside — 70% of patients drop their home exercise program within the first 4 weeks. The exercises work, adherence doesn't. The target user spends 8+ hours seated daily, building the very tension physical therapy is meant to release, and has typically already downloaded and abandoned 2 other PT apps that feel clinical, dense, and joyless.",
